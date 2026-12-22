@@ -1,17 +1,18 @@
 \usepackage{amssymb}
 \setmathfont{Latin Modern Math}
 \setmathfont[range=\mathbb]{TeX Gyre Pagella Math}
-\def\d{\mathrm{d}}
-\def\R{\mathbb{R}}
-\def\C{\mathbb{C}}
-\def\Q{\mathbb{Q}}
-\def\N{\mathbb{N}}
-\def\Z{\mathbb{Z}}
-\def\span{\operatorname{span}}
-\def\card{\operatorname{Card}}
-\def\im{\operatorname{Im}}
-\def\rank{\operatorname{rank}}
-\def\tr{\operatorname{tr}}
+% 用单行宏定义，让 LaTeX Workshop 的公式预览和 XeLaTeX 共用同一份符号。
+\renewcommand{\d}{\mathrm{d}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\renewcommand{\span}{\operatorname{span}}
+\newcommand{\card}{\operatorname{Card}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\tr}{\operatorname{tr}}
 \newcommand{\bs}[1]{\boldsymbol{#1}}
 \newcommand{\ora}[1]{\overrightarrow{#1}}
 \newcommand{\myspace}[1]{\par\vspace{#1\baselineskip}}

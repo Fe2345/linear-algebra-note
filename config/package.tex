@@ -18,6 +18,9 @@
 \usepackage{bm}
 
 \usepackage{fancyhdr}
+% 保留 ctex 的章、节编号和标题原有的大小写，整书和独立章节共用。
+\renewcommand{\chaptermark}[1]{\markboth{\CTEXifname{\CTEXthechapter\quad}{}#1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\CTEXifname{\CTEXthesection\quad}{}#1}}
 \usepackage[dvipsnames, svgnames]{xcolor}
 \usepackage{listings}
 

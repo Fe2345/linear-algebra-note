@@ -1,7 +1,15 @@
-\input{\path/package.tex}
-\input{\path/theorem1.tex}
-\input{\path/custom.tex}
-\input{\path/paragraph.tex}
+% LaTeX Workshop 扫描依赖时不会展开 \path，整书和单章都使用显式路径。
+\ifx\allfiles\undefined
+    \input{../config/package.tex}
+    \input{../config/theorem1.tex}
+    \input{../config/custom.tex}
+    \input{../config/paragraph.tex}
+\else
+    \input{config/package.tex}
+    \input{config/theorem1.tex}
+    \input{config/custom.tex}
+    \input{config/paragraph.tex}
+\fi
 
 \def\myIndex{0}
 % \input{\path/cover_package_\myIndex.tex}
